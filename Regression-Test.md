@@ -40,6 +40,7 @@ Current Testing Criteria
 
 | `Date` | `Version` | `1 Thread` | `8 Threads` |
 |:---:|:---:|:---:|:---:|
+| 2026&#8209;09&#8209;18 | [master][180926-master] vs [Stockfish 19]<br><sub>`Bench: 1687572`<br>Simplify TT cutoff and penalize condition checks<br>[\[differences\]][180926-dif] `25`</sub> | Elo: [5.45][180926-elo1] ±1.30<br><sub>Ptnml:&nbsp;13,&nbsp;6016,&nbsp;17007,&nbsp;6945,&nbsp;19<br>nElo: 11.68 ±2.78<br>PairsRatio: 1.16<br>[\[raw statistics\]][180926-raw1]</sub> | Elo: [3.02][180926-elo8] ±1.18<br><sub>Ptnml:&nbsp;7,&nbsp;5084,&nbsp;19296,&nbsp;5607,&nbsp;6<br>nElo: 7.13 ±2.78<br>PairsRatio: 1.10<br>[\[raw statistics\]][180926-raw8]</sub>
 
 </div>
 
@@ -2280,6 +2281,13 @@ chess engines. Here is a collection of some useful links in that regard.
 [SF19DP]:         https://github.com/user-attachments/assets/44bef3a2-7928-448a-8a9c-1a95a98ea204 "Development Progress"
 [SF19RN]:         https://stockfishchess.org/blog/2026/stockfish-19/ "Release Notes"
 [050926-dif]:     https://github.com/official-stockfish/Stockfish/compare/43a2be0186...edb0d9db673
+
+[180926-dif]:     https://github.com/official-stockfish/Stockfish/compare/edb0d9db67...e7b67b9b13
+[180926-elo1]:    https://tests.stockfishchess.org/tests/view/6aad8ae1dbd128aac8fd56dc
+[180926-elo8]:    https://tests.stockfishchess.org/tests/view/6aad8aecdbd128aac8fd56de
+[180926-master]:  https://github.com/official-stockfish/Stockfish/commit/e7b67b9b13d05bced9b7976fe17cab21634c86e4
+[180926-raw1]:    https://tests.stockfishchess.org/tests/stats/6aad8ae1dbd128aac8fd56dc
+[180926-raw8]:    https://tests.stockfishchess.org/tests/stats/6aad8aecdbd128aac8fd56de
 
 [graph-current]:  charts/current.svg
 [graph-elo1]:     charts/elo-1t.svg
