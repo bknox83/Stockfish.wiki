@@ -645,7 +645,7 @@ chess engines. Here is a collection of some useful links in that regard.
 [280413-master]:  https://github.com/official-stockfish/Stockfish/commit/06b9140e5ccd9e3579315ea2abb2ba93126c48fa
 [280413-raw1]:    https://tests.stockfishchess.org/tests/stats/517f5f538f0c3e0fd9df8d35
 [Stockfish 3]:    https://github.com/official-stockfish/Stockfish/commit/aa2368a6878a867fe63247ee2adf2fde3dfe22be
-[SF3DP]:          https://user-images.githubusercontent.com/64992190/156417306-225679a1-f73b-4dd8-9fc7-390cca2c6e4f.png "Development Progress"
+[SF3DP]:          charts/sf3-progress.svg "Development Progress"
 [SF3RN]:          https://stockfishchess.org/blog/2013/stockfish-3/ "Release Notes"
 [300413-dif]:     https://github.com/official-stockfish/Stockfish/compare/3caeabf73b...aa2368a687
 [160513-dif]:     https://github.com/official-stockfish/Stockfish/compare/aa2368a687...f7c013edd0
@@ -689,7 +689,7 @@ chess engines. Here is a collection of some useful links in that regard.
 [180813-master]:  https://github.com/official-stockfish/Stockfish/commit/91c2c44fb1987e3587a9b1037ce6a34369995ba2
 [180813-raw1]:    https://tests.stockfishchess.org/tests/stats/521077fb0ebc593f4bb9a39d
 [Stockfish 4]:    https://github.com/official-stockfish/Stockfish/commit/4d120ee02edff250a6661e63d913e70efc37e2b6
-[SF4DP]:          https://user-images.githubusercontent.com/64992190/156417121-89472d65-0d79-496d-a660-8073de2f1e45.png "Development Progress"
+[SF4DP]:          charts/sf4-progress.svg "Development Progress"
 [SF4RN]:          https://stockfishchess.org/blog/2013/stockfish-4/ "Release Notes"
 [200813-dif]:     https://github.com/official-stockfish/Stockfish/compare/aa2368a687...4d120ee02e
 [290813-dif]:     https://github.com/official-stockfish/Stockfish/compare/4d120ee02e...5d90c149b5
@@ -797,7 +797,7 @@ chess engines. Here is a collection of some useful links in that regard.
 [291113A-master]: https://github.com/official-stockfish/Stockfish/commit/67e5581e37df2c7481be6261dcefa9fb41439c81
 [291113A-raw1]:   https://tests.stockfishchess.org/tests/stats/529939330ebc5903719161c0
 [Stockfish DD]:   https://github.com/official-stockfish/Stockfish/commit/c5bb9b9da943c49fbead1507ba7213bd7fb5e415
-[SFDDDP]:         https://user-images.githubusercontent.com/64992190/156417012-2f1670a7-583d-4519-b86b-f3604c38d0d6.png "Development Progress"
+[SFDDDP]:         charts/sfdd-progress.svg "Development Progress"
 [SFDDRN]:         https://stockfishchess.org/blog/2013/stockfish-dd/ "Release Notes"
 [291113B-dif]:    https://github.com/official-stockfish/Stockfish/compare/4d120ee02e...c5bb9b9da9
 [091213-dif]:     https://github.com/official-stockfish/Stockfish/compare/c5bb9b9da9...8e9d4081ee
@@ -889,7 +889,7 @@ chess engines. Here is a collection of some useful links in that regard.
 [240514-master]:  https://github.com/official-stockfish/Stockfish/commit/495a0fa699fb3f8ed36fe343fbd910479df4e2f1
 [240514-raw1]:    https://tests.stockfishchess.org/tests/stats/53828e440ebc595e74193f03
 [Stockfish 5]:    https://github.com/official-stockfish/Stockfish/commit/54f8a9cb138a1bc0b0054b98f911fafd8d1b03ad
-[SF5DP]:          https://user-images.githubusercontent.com/64992190/156416921-bd44dc86-a612-4963-b067-ba2b5e3547f5.png "Development Progress"
+[SF5DP]:          charts/sf5-progress.svg "Development Progress"
 [SF5RN]:          https://stockfishchess.org/blog/2014/stockfish-5/ "Release Notes"
 [310514-dif]:     https://github.com/official-stockfish/Stockfish/compare/c5bb9b9da9...54f8a9cb13
 [030614-dif]:     https://github.com/official-stockfish/Stockfish/compare/54f8a9cb13...adeded29fb
@@ -953,7 +953,7 @@ chess engines. Here is a collection of some useful links in that regard.
 [180115-master]:  https://github.com/official-stockfish/Stockfish/commit/97a034ad3e8b25f0e8e1dd03d31f4689180f7547
 [180115-raw1]:    https://tests.stockfishchess.org/tests/stats/54bbf1c10ebc59238ddbd4d0
 [Stockfish 6]:    https://github.com/official-stockfish/Stockfish/commit/5b555525d2f9cbff446b7461d1317948e8e21cd1
-[SF6DP]:          https://user-images.githubusercontent.com/64992190/156416818-2c46d7cf-6cf1-40be-ba6e-c19ceed3e6b0.png "Development Progress"
+[SF6DP]:          charts/sf6-progress.svg "Development Progress"
 [SF6RN]:          https://stockfishchess.org/blog/2015/stockfish-6/ "Release Notes"
 [270115-dif]:     https://github.com/official-stockfish/Stockfish/compare/54f8a9cb13...5b555525d2
 [080215-dif]:     https://github.com/official-stockfish/Stockfish/compare/5b555525d2...e118570038
@@ -1001,7 +1001,7 @@ chess engines. Here is a collection of some useful links in that regard.
 [271215-master]:  https://github.com/official-stockfish/Stockfish/commit/a5c76d69c346d620b6f7a300d4a33cc5867f4d64
 [271215-raw1]:    https://tests.stockfishchess.org/tests/stats/5681810d0ebc5966b711a940
 [Stockfish 7]:    https://github.com/official-stockfish/Stockfish/commit/dd9cf305816c84c2acfa11cae09a31c4d77cc5a5
-[SF7DP]:          https://user-images.githubusercontent.com/64992190/156416613-a26e434d-37f9-47fc-a87e-7c3969d54dca.png "Development Progress"
+[SF7DP]:          charts/sf7-progress.svg "Development Progress"
 [SF7RN]:          https://stockfishchess.org/blog/2016/stockfish-7/ "Release Notes"
 [020116-dif]:     https://github.com/official-stockfish/Stockfish/compare/5b555525d2...dd9cf30581
 [280116-dif]:     https://github.com/official-stockfish/Stockfish/compare/dd9cf30581...aedebe35cf
@@ -1041,7 +1041,7 @@ chess engines. Here is a collection of some useful links in that regard.
 [071016-master]:  https://github.com/official-stockfish/Stockfish/commit/073eed590edf992ed3aeb6c754cb0b3b394fe79d
 [071016-raw1]:    https://tests.stockfishchess.org/tests/stats/57f9f64d0ebc59038170fb15
 [Stockfish 8]:    https://github.com/official-stockfish/Stockfish/commit/369eff437cc081eb4b8ab5f519cf3f86b79e87d0
-[SF8DP]:          https://user-images.githubusercontent.com/64992190/156416476-2ce4e02c-62a1-4f0d-9430-d14368bca1a1.png "Development Progress"
+[SF8DP]:          charts/sf8-progress.svg "Development Progress"
 [SF8RN]:          https://stockfishchess.org/blog/2016/stockfish-8/ "Release Notes"
 [011116-dif]:     https://github.com/official-stockfish/Stockfish/compare/dd9cf30581...369eff437c
 [311216-dif]:     https://github.com/official-stockfish/Stockfish/compare/369eff437c...43f6b33e50
@@ -1089,7 +1089,7 @@ chess engines. Here is a collection of some useful links in that regard.
 [230118-master]:  https://github.com/official-stockfish/Stockfish/commit/254d995e187d8ecd02c3e5613e43aab525e41e22
 [230118-raw1]:    https://tests.stockfishchess.org/tests/stats/5a673c8a0ebc590d945d5815
 [Stockfish 9]:    https://github.com/official-stockfish/Stockfish/commit/378c8bdbb8f930472fc4316aa6c417802294bbad
-[SF9DP]:          https://user-images.githubusercontent.com/64992190/156416383-f40f1fda-6577-4b5e-b359-c5dd97620086.png "Development Progress"
+[SF9DP]:          charts/sf9-progress.svg "Development Progress"
 [SF9RN]:          https://stockfishchess.org/blog/2018/stockfish-9/ "Release Notes"
 [310118-dif]:     https://github.com/official-stockfish/Stockfish/compare/369eff437c...378c8bdbb8
 [280218-dif]:     https://github.com/official-stockfish/Stockfish/compare/378c8bdbb8...94abc2a0cf
@@ -1225,7 +1225,7 @@ chess engines. Here is a collection of some useful links in that regard.
 [271118-master]:  https://github.com/official-stockfish/Stockfish/commit/7b6fa353a3858b092e1a43ef69b3035cb5d3b5c0
 [271118-raw1]:    https://tests.stockfishchess.org/tests/stats/5bfcfa2b0ebc5902bced8acf
 [Stockfish 10]:   https://github.com/official-stockfish/Stockfish/commit/b4c239b625285307c5871f1104dc3fb80aa6d5d2
-[SF10DP]:         https://user-images.githubusercontent.com/64992190/156416236-9dc49028-5cf4-4cb3-9314-a3c3a3d7b12b.png "Development Progress"
+[SF10DP]:         charts/sf10-progress.svg "Development Progress"
 [SF10RN]:         https://stockfishchess.org/blog/2018/stockfish-10/ "Release Notes"
 [291118-dif]:     https://github.com/official-stockfish/Stockfish/compare/378c8bdbb8...b4c239b625
 [061218-dif]:     https://github.com/official-stockfish/Stockfish/compare/b4c239b625...5c2fbcd09b
@@ -1383,7 +1383,7 @@ chess engines. Here is a collection of some useful links in that regard.
 [170120-raw1]:    https://tests.stockfishchess.org/tests/stats/5e2258dd346e35ac603b7d8c
 [170120-raw8]:    https://tests.stockfishchess.org/tests/stats/5e22593d346e35ac603b7d8f
 [Stockfish 11]:   https://github.com/official-stockfish/Stockfish/commit/c3483fa9a7d7c0ffa9fcc32b467ca844cfb63790
-[SF11DP]:         https://user-images.githubusercontent.com/64992190/156415721-adef6287-f523-4cc4-b7e8-cc920bdd7bdc.png "Development Progress"
+[SF11DP]:         charts/sf11-progress.svg "Development Progress"
 [SF11RN]:         https://stockfishchess.org/blog/2020/stockfish-11/ "Release Notes"
 [280120-dif]:     https://github.com/official-stockfish/Stockfish/compare/c3483fa9a7...71e0b5385e
 [280120-elo1]:    https://tests.stockfishchess.org/tests/view/5e307251ab2d69d58394fdb9
@@ -1486,7 +1486,7 @@ chess engines. Here is a collection of some useful links in that regard.
 [020920-raw1]:    https://tests.stockfishchess.org/tests/stats/5f4faef2ba100690c5cc5e79
 [020920-raw8]:    https://tests.stockfishchess.org/tests/stats/5f4faf0eba100690c5cc5e7b
 [Stockfish 12]:   https://github.com/official-stockfish/Stockfish/commit/c306d838697011da0a960758dde3f7ede6849060
-[SF12DP]:         https://user-images.githubusercontent.com/64992190/156415498-30505e38-cfaa-4656-af7d-c5a007b168dd.png "Development Progress"
+[SF12DP]:         charts/sf12-progress.svg "Development Progress"
 [SF12RN]:         https://stockfishchess.org/blog/2020/stockfish-12/ "Release Notes"
 [080920-dif]:     https://github.com/official-stockfish/Stockfish/compare/c306d83869...0405f35403
 [080920-elo1]:    https://tests.stockfishchess.org/tests/view/5f57f1762f5ee9c2a401eb7c
@@ -1545,7 +1545,7 @@ chess engines. Here is a collection of some useful links in that regard.
 [150221-raw1]:    https://tests.stockfishchess.org/tests/stats/602bcccf7f517a561bc49b11
 [150221-raw8]:    https://tests.stockfishchess.org/tests/stats/602bd7b27f517a561bc49b1e
 [Stockfish 13]:   https://github.com/official-stockfish/Stockfish/commit/3597f1942ec6f2cfbd50b905683739b0900ff5dd
-[SF13DP]:         https://user-images.githubusercontent.com/64992190/156415393-f800b8c2-344b-4de1-b74a-c9f1715012d5.png "Development Progress"
+[SF13DP]:         charts/sf13-progress.svg "Development Progress"
 [SF13RN]:         https://stockfishchess.org/blog/2021/stockfish-13/ "Release Notes"
 [180221-dif]:     https://github.com/official-stockfish/Stockfish/compare/c306d83869...3597f1942e
 [260221-dif]:     https://github.com/official-stockfish/Stockfish/compare/3597f1942e...0f3f5d85fb
@@ -1583,7 +1583,7 @@ chess engines. Here is a collection of some useful links in that regard.
 [290621-raw1]:    https://tests.stockfishchess.org/tests/stats/60dae5363beab81350aca077
 [290621-raw8]:    https://tests.stockfishchess.org/tests/stats/60dae6033beab81350aca07b
 [Stockfish 14]:   https://github.com/official-stockfish/Stockfish/commit/773dff020968f7a6f590cfd53e8fd89f12e15e36
-[SF14DP]:         https://user-images.githubusercontent.com/64992190/156415128-ee9d81c9-7360-47b2-a800-d11a7518bbb1.png "Development Progress"
+[SF14DP]:         charts/sf14-progress.svg "Development Progress"
 [SF14RN]:         https://stockfishchess.org/blog/2021/stockfish-14/ "Release Notes"
 [020721-dif]:     https://github.com/official-stockfish/Stockfish/compare/3597f1942e...773dff0209
 [260721-dif]:     https://github.com/official-stockfish/Stockfish/compare/773dff0209...237ed1ef8f
@@ -1690,7 +1690,7 @@ chess engines. Here is a collection of some useful links in that regard.
 [170422-raw1uho]: https://tests.stockfishchess.org/tests/stats/625d2400ff677a888877d3df
 [170422-raw8]:    https://tests.stockfishchess.org/tests/stats/625d1586ff677a888877d1c5
 [Stockfish 15]:   https://github.com/official-stockfish/Stockfish/commit/e6e324eb28fd49c1fc44b3b65784f85a773ec61c
-[SF15DP]:         https://user-images.githubusercontent.com/64992190/163892421-aa025052-53ab-4a53-9162-4043b6f021b0.png "Development Progress"
+[SF15DP]:         charts/sf15-progress.svg "Development Progress"
 [SF15RN]:         https://stockfishchess.org/blog/2022/stockfish-15/ "Release Notes"
 [180422-dif]:     https://github.com/official-stockfish/Stockfish/compare/773dff0209...e6e324eb28
 [140522-dif]:     https://github.com/official-stockfish/Stockfish/compare/e6e324eb28...5372f81cc8
@@ -1848,7 +1848,7 @@ chess engines. Here is a collection of some useful links in that regard.
 [220623-raw8]:    https://tests.stockfishchess.org/tests/stats/64940956dc7002ce609c99a7
 
 [Stockfish 16]:   https://github.com/official-stockfish/Stockfish/commit/68e1e9b381
-[SF16DP]:         https://github.com/official-stockfish/Stockfish/assets/63931154/5297318e-89fb-407f-a8a8-9e4278d90eda "Development Progress"
+[SF16DP]:         charts/sf16-progress.svg "Development Progress"
 [SF16RN]:         https://stockfishchess.org/blog/2023/stockfish-16/ "Release Notes"
 [290623-dif]:     https://github.com/official-stockfish/Stockfish/compare/e6e324eb28...68e1e9b381
 
@@ -2021,7 +2021,7 @@ chess engines. Here is a collection of some useful links in that regard.
 [030924-raw8]:    https://tests.stockfishchess.org/tests/stats/66d738c69de3e7f9b33d159c
 
 [Stockfish 17]:   https://github.com/official-stockfish/Stockfish/commit/e0bfc4b69bbe928d6f474a46560bcc3b3f6709aa
-[SF17DP]:         https://github.com/user-attachments/assets/9e3c74ea-93bf-4f4d-94ca-a344efbc2da6 "Development Progress"
+[SF17DP]:         charts/sf17-progress.svg "Development Progress"
 [SF17RN]:         https://stockfishchess.org/blog/2024/stockfish-17/ "Release Notes"
 [060924-dif]:     https://github.com/official-stockfish/Stockfish/compare/68e1e9b381...e0bfc4b69b
 
@@ -2212,7 +2212,7 @@ chess engines. Here is a collection of some useful links in that regard.
 [150126-raw8]:    https://tests.stockfishchess.org/tests/stats/696a9e4dcec152c6220c1d1b
 
 [Stockfish 18]:   https://github.com/official-stockfish/Stockfish/commit/cb3d4ee9b47d0c5aae855b12379378ea1439675c
-[SF18DP]:         https://github.com/user-attachments/assets/48a7d32e-64f9-4eb9-942c-e2687ba88a09 "Development Progress"
+[SF18DP]:         charts/sf18-progress.svg "Development Progress"
 [SF18RN]:         https://stockfishchess.org/blog/2026/stockfish-18/ "Release Notes"
 [310126-dif]:     https://github.com/official-stockfish/Stockfish/compare/e0bfc4b69b...cb3d4ee9b47
 
@@ -2278,7 +2278,7 @@ chess engines. Here is a collection of some useful links in that regard.
 [190826-raw8]:    https://tests.stockfishchess.org/tests/stats/6a85df595b1b38ebda864ccf
 
 [Stockfish 19]:   https://github.com/official-stockfish/Stockfish/commit/edb0d9db6731067ec50ce619ff372b463bc4dd5d
-[SF19DP]:         https://github.com/user-attachments/assets/44bef3a2-7928-448a-8a9c-1a95a98ea204 "Development Progress"
+[SF19DP]:         charts/sf19-progress.svg "Development Progress"
 [SF19RN]:         https://stockfishchess.org/blog/2026/stockfish-19/ "Release Notes"
 [050926-dif]:     https://github.com/official-stockfish/Stockfish/compare/43a2be0186...edb0d9db673
 
